@@ -1,0 +1,959 @@
+fileFormatVersion: 2
+guid: e784d7d563909494d9cae97eebe32f77
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 18
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 537
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 645aba0c0a82f3a45b599b9eca545f49
+      internalID: 1877048491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 537
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de35ac94ba4314a40b054cf242f12162
+      internalID: -1330898266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 537
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ffe305dcb1f794da31a2a63a91dac2
+      internalID: 153270685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 537
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3330930942312c44d9b7fe70cda22d62
+      internalID: 1748553694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_4
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 537
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c641c120ae174543bf17050f2fb725e
+      internalID: -2147423339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: large_don_angry
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 531
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af51732c376944940861202cd589be68
+      internalID: -882185036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: large_ka_angry
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 531
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ea1ee6869b01b849843e4188fa76a28
+      internalID: -555374725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: large_body
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 531
+        width: 8
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba52939618469d941b7c11de2c5f8054
+      internalID: 1690248825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: head
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 492
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5e15b77bdb6d6c4f99bcbff186422bf
+      internalID: -1444655227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_9
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 492
+        width: 52
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c76bf7fc85542e46ac76a95ea4c8108
+      internalID: 182965953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_10
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 492
+        width: 52
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ea1dc097cd8f7440b5a74658fd979a6
+      internalID: 757228335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: balloon
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 492
+        width: 51
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd0c82d67560a24cbbf44f0aad69dfc
+      internalID: -561097225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7184da95c3377fd4baea9e8e69a74332
+      internalID: 1461893142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_13
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 447
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c1d187c0df8b1d44a5af89d98f8a882
+      internalID: 1690885509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_14
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 447
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c54ce95262514f740a89db6c62bb7aed
+      internalID: -459146468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_15
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 447
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27dae46a456d0844da28e9cfcabda24c
+      internalID: -1555087229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_16
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 447
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b730e5e0840ad5498292b65dcb2ec31
+      internalID: 1047665705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_17
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 447
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12f369047a5d1024eafa9841afe70432
+      internalID: -1733092794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_18
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 447
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df279dba33494424fa9b4680ca2fc19a
+      internalID: 456441413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_19
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 447
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40e8037a501d39542ac097ae040878d8
+      internalID: -1454830829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 410
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9d42e81ed631b7418ac6d52b5390a51
+      internalID: -1634364089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_21
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 410
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b96b962365685449d3a04cdb435f4c
+      internalID: -1142348825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_22
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 410
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beb14b83e6ed9e844a694b36448b4547
+      internalID: 401427409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_23
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 410
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb3b505fd9b9c34f88f3ffe17464a6d
+      internalID: 287881726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_24
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 410
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de74b0f68b9e28049bdd8b5e63eb7185
+      internalID: -725151166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_25
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 410
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3b5c01801f2ecc4fa203d0d37e98f9a
+      internalID: -2057564140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_26
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 371
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d77858bbbeba0404b97d52ab3618f7da
+      internalID: 180395070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_27
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 371
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2adcbbe41aeb9b4abc65d5813a5433d
+      internalID: -1216679530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_28
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 371
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90c0d4a0afda6443ac64284943f3313
+      internalID: -1790544992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_29
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 371
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383af92f50d46cd4eb09c297a0ca501b
+      internalID: -1268015810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_30
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 477
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f483107a815c0c4ab8a2ffc0fe590c0
+      internalID: 1515266875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements
+        - Notes & Note Lane_31
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 447
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3617e2f95bebafb40ad33e2be640faa5
+      internalID: 1285606732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: body
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 492
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26e20b25917ee244b90a61a30b1747ae
+      internalID: -1615185316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tail
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 492
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f228bee836057d44b72e2e92d30fe1c
+      internalID: 1485841273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: large_head
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 531
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4d231c3cbcfe13428a05b12cc88e73d
+      internalID: 11603485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: large_tail
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 531
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5bcef3d184c3a4999a47d2c2ef76c4
+      internalID: 1109376347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_0: 1877048491
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_1: -1330898266
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_10: 757228335
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_12: 1461893142
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_13: 1690885509
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_14: -459146468
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_15: -1555087229
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_16: 1047665705
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_17: -1733092794
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_18: 456441413
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_19: -1454830829
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_2: 153270685
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_20: -1634364089
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_21: -1142348825
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_22: 401427409
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_23: 287881726
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_24: -725151166
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_25: -2057564140
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_26: 180395070
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_27: -1216679530
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_28: -1790544992
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_29: -1268015810
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_3: 1748553694
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_30: 1515266875
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_31: 1285606732
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_4: -2147423339
+      PlayStation 2 - Taiko no Tatsujin_ Tatakon de Dodon ga Don - UI Elements - Notes & Note Lane_9: 182965953
+      balloon: -561097225
+      body: -1615185316
+      head: -1444655227
+      large_body: 1690248825
+      large_don_angry: -882185036
+      large_head: 11603485
+      large_ka_angry: -555374725
+      large_tail: 1109376347
+      tail: 1485841273
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

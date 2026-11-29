@@ -1,0 +1,415 @@
+fileFormatVersion: 2
+guid: 7cf6b2006e2693a4fa6fe929e7c48b0f
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 88
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_0
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 1806
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec6e5e76821e58241891db165c200106
+      internalID: -683929378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_1
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1815
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c4339fd7deb004998fba1405e61ca7
+      internalID: -316388939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_2
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 1706
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86caba7deaf9b464da68c269313a62a0
+      internalID: 102694836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_3
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 1918
+        width: 117
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5b1848b1f2a7564a9600bef80b8d06e
+      internalID: -514372332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_4
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 1006
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1be87076d1ff5c54abdddfa3677a948f
+      internalID: -1132756252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_5
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 1552
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12b3c499ba182f240bd56c906b038336
+      internalID: 360248016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_6
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 1790
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d28ca06bc08c05640bc3068badcc0a37
+      internalID: 1039953191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_7
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 1012
+        width: 80
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2efae8a002dd7e74e92d29a4fedb2775
+      internalID: 1720307315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_8
+      rect:
+        serializedVersion: 2
+        x: 2549
+        y: 301
+        width: 127
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82431a687bd618849aa89493f469c28e
+      internalID: 1530056093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_9
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 207
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde826147b59fa14ba421fa54916e140
+      internalID: -626997776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score
+        Counter_10
+      rect:
+        serializedVersion: 2
+        x: 2551
+        y: 131
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50e5292d56af6e14e9f4d26b6aaafa4d
+      internalID: 1823157732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score_bar_blank
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1234
+        width: 1048
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8879a12e79a0f3148b85bff1a7de9c20
+      internalID: -395677131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_0: -683929378
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_1: -316388939
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_10: 1823157732
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_2: 102694836
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_3: -514372332
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_4: -1132756252
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_5: 360248016
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_6: 1039953191
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_7: 1720307315
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_8: 1530056093
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_9: -626997776
+      score_bar_blank: -395677131
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

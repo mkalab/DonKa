@@ -1,0 +1,2897 @@
+fileFormatVersion: 2
+guid: f3296c9db4d3c2648a764c32570dcb5d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 6594
+        width: 247
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1069ffbae0b054e4d9f9e56a022d2a3b
+      internalID: -1351654830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_1
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 6591
+        width: 246
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 990bb4584f383f84a853c833f9e92e41
+      internalID: 986748564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_2
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 6591
+        width: 247
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e6d632e08a131e49b5fe2c0210fb194
+      internalID: -970172394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_3
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 6591
+        width: 246
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de5a31c33b3a150478ed7f6e979979e3
+      internalID: -1174318584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: balloon_frame1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 6315
+        width: 238
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c97d12ce53962e84895341a1f320b4fd
+      internalID: 846746310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: balloon_frame2
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 6315
+        width: 251
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c34c4345eaa13484bbb756ad3c66bd07
+      internalID: -1508465714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: balloon_frame3
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 6317
+        width: 297
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1bd31337b2e51e428f08a946a91e116
+      internalID: 1394398274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_7
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 6028
+        width: 247
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd883f469b58f744b859c23bcdab3d5
+      internalID: 2096707533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_8
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 6028
+        width: 248
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9c5092d454a1cc4cb944535c3093a0f
+      internalID: 1416143016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_9
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 6003
+        width: 265
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1647e8501a1b514ea01bb170e063351
+      internalID: -1952459499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_10
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 5732
+        width: 246
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf92fabf58496274e90d6ee4c83f8e5d
+      internalID: 1262930032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_11
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 5740
+        width: 257
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a31b8eadb66474d4193a4a9e54a0885f
+      internalID: -1832434559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_12
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 5740
+        width: 246
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f694836bea5ee344da68f1b2442cba81
+      internalID: -640668560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_13
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 5745
+        width: 249
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ce8d0293c5eade4c8a69cdbd0f5cbbf
+      internalID: -81795851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_14
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 5474
+        width: 275
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a29fa536e3275e45aae18608206c270
+      internalID: -2115400953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_15
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 5471
+        width: 238
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 197fc8b02c889454f90e384a5e7b0869
+      internalID: 247952377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_16
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 5478
+        width: 275
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e6af7007a134645b18e397fd32fd8d
+      internalID: 880320111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_17
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 5480
+        width: 254
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d559d249e9befe458af347577297ad6
+      internalID: 1788068964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_18
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 5475
+        width: 239
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85ce9234e78a6ee489e5766111cb9f74
+      internalID: 431789775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_19
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 5525
+        width: 285
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b08fbbe92edba0b47ab07123b4b93d01
+      internalID: 1499186205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_20
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 5159
+        width: 265
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed7b6ab63ae5344e8b0c1c487ba78c5
+      internalID: -1599397141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_21
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 5159
+        width: 277
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34dac739a62e3424ebedce64c60c6d7e
+      internalID: 255849927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_22
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 5161
+        width: 304
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cccbb62136725d44aaa0aed9389058ea
+      internalID: 1887556934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_23
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 5163
+        width: 305
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0b85cd93e895b041abaa742dee6e7e5
+      internalID: 1144902065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_24
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 4842
+        width: 247
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f08854f8338eb149a15e479ce50e716
+      internalID: 229598871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_25
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 4839
+        width: 246
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 787af6e0b0e956b4a9300c3f26835393
+      internalID: 274435936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_26
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 4839
+        width: 247
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5943f2105b05dbf4e9083a9366b3134a
+      internalID: 1335953700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_27
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 4839
+        width: 246
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c16a437585b0d8149ac7176cc497fbd6
+      internalID: 1663916901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_28
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 4563
+        width: 238
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce490472cb150164481f2d7fda97d79a
+      internalID: -1732738983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_29
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 4563
+        width: 251
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47655e5d3ae04b54c99d4566e826aa13
+      internalID: 885664725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_30
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 4565
+        width: 297
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c43ee4928eedba4dac11ec14b83607c
+      internalID: -472445181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_31
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 4276
+        width: 247
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd9119fd424717047ab2ac9d9083303d
+      internalID: 159238479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_32
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 4276
+        width: 248
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff27d574bdbe47049b1ce45a51a1eb55
+      internalID: -1212931864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_33
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 4251
+        width: 265
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7319c1b2147d25749b0327218a2741c9
+      internalID: -719312425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 3980
+        width: 246
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa606eb028ec344395b1ea489993a82
+      internalID: 1602776959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_35
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 3988
+        width: 257
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0123493cbd61ae444aa26c51fc8b3c35
+      internalID: -897407776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_36
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 3988
+        width: 246
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71fcd1a5c589a5f4cb573897dd7a8d79
+      internalID: -271283178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_37
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 3993
+        width: 249
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaf74717b70429f44b8963afd6571400
+      internalID: -343066316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_38
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 3722
+        width: 275
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e61d337fb2ca29243bd50857d8a41e6a
+      internalID: -1686145489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_39
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 3719
+        width: 238
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab46ca22c882f2d4f81ba4b0197a67fa
+      internalID: 414560580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_40
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 3726
+        width: 275
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24216053ffaf0c149884442c96804a4f
+      internalID: -941883871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_41
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 3728
+        width: 254
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d4a551f1e3c1f40abb299f637b4d00
+      internalID: -772205394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_42
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 3723
+        width: 239
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48e35f448878b64478e588ec11414d1f
+      internalID: -938003554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_43
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 3773
+        width: 285
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dbd65c0a819a084bbbb64a21356891f
+      internalID: -978538740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_44
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 3407
+        width: 265
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddda3150a40560c47869311629912838
+      internalID: -504292222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_45
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 3407
+        width: 277
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7908e2a35b1a2349aae58cfbe9aedcb
+      internalID: 1360835993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_46
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 3409
+        width: 304
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f2aa1623c261e04684eabd4c004b525
+      internalID: 263987359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_47
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 3411
+        width: 305
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e86bf278e76f324399b9c24275df117
+      internalID: 1249757601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_48
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 3147
+        width: 247
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b4834a2cd14fab4f939040cced22b87
+      internalID: 701153096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_49
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 3144
+        width: 247
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 757dd46f9f126ed40852217effa9d19f
+      internalID: 973160605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_50
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 3144
+        width: 247
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0572e53b7cf7364cb612aa135d9759c
+      internalID: -1618323925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_51
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 3144
+        width: 247
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef9aa4063d6267b4dba785ffd934ab9b
+      internalID: -1441715583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_52
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2868
+        width: 238
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70ffddea80c675b4fb120978fbb3f28f
+      internalID: -1866061737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_53
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 2868
+        width: 251
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2adf653f98a2ff44a861a9834c290e5a
+      internalID: -315119811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_54
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 2870
+        width: 297
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75c801a2ee0175e4d814d4df37db3595
+      internalID: 856963247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_55
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 2580
+        width: 247
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0801d758c17a41c4ebe6911a65f9d499
+      internalID: 109076604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_56
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 2580
+        width: 248
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2424a56fc7d5eea409b513e7df946047
+      internalID: 1661911707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_57
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 2556
+        width: 266
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c1a7867085c5e439b171f68f387198
+      internalID: 1414444517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_58
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 2285
+        width: 247
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c176ca62df953014ba7b1e2c21e23931
+      internalID: -1196677908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_59
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 2293
+        width: 257
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e77c333fc0cf39d4b917adac62a96751
+      internalID: 191004419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_60
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 2293
+        width: 246
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55dfab185a99feb48b6cd02b017c1a89
+      internalID: 1439670204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_61
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 2297
+        width: 249
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10a066c4be5cb014a8e1ff011055c5b3
+      internalID: -1957765803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_62
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 2027
+        width: 275
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb81d67d5ea747e42bf07dc60f826142
+      internalID: 969346849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_63
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 2024
+        width: 238
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 209833c421f9daf41b38534825b21d08
+      internalID: 1840213975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_64
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 2031
+        width: 275
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8140c8be80e00f141a3cd95466ecb9a4
+      internalID: 950078587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_65
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 2033
+        width: 254
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d32788cfcfa5cd4caa4f3224530c929
+      internalID: 907029117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_66
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 2028
+        width: 239
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f50131209c5a94d4a8c56a70ded4c8a1
+      internalID: -101522027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_67
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 2078
+        width: 285
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b369f5951f8ec8543ba32b38a373c5ac
+      internalID: -1139457413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_68
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1712
+        width: 265
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a34c9f2e25b9c2449df25b2b8fbe46c
+      internalID: -68508986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_69
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1712
+        width: 277
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c670804ef59ce449a7d5be23fc34541
+      internalID: 523440655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_70
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1714
+        width: 305
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1de9bc521650d2b4a988d5e63c01e4d1
+      internalID: 1435240989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_71
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1716
+        width: 305
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b13d2c0062b2e6940b9b7c37fecbe5d2
+      internalID: -586443778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_72
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1479
+        width: 247
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2325ffee0b464224a82039850ef4dab7
+      internalID: 1596140536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_73
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 1476
+        width: 247
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e65ba9d272e7c974b85aedd9faa58406
+      internalID: 157549009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_74
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1476
+        width: 247
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d1d300f32d4db741971a20e99fd4905
+      internalID: 634089212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_75
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 1476
+        width: 247
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9c2de51efed49e46bc0005ea5eaadaa
+      internalID: -348027816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_76
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1200
+        width: 238
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f369d048beee0df4eb70fefdc0048dc3
+      internalID: -23073534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_77
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1200
+        width: 251
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 112a36740e923fe42bfde325f61770f0
+      internalID: -1199159488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_78
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1202
+        width: 297
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3df9e658324f9134ea31681618de639c
+      internalID: -1002514397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_79
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 912
+        width: 247
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3176e061e2ab7347a66e8536d317299
+      internalID: 653268347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_80
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 912
+        width: 248
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d41e0cf00061ffa45bcb449c6f6247a6
+      internalID: 890372630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_81
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 888
+        width: 266
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6121fbd2a48b14c966a0c65123dbfc
+      internalID: -1363512527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_82
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 617
+        width: 247
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23127665ddbe8c143b30d52a6f52a072
+      internalID: -1527427698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_83
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 625
+        width: 257
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f28110338f19c17438a13ac03738c090
+      internalID: -190449185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_84
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 625
+        width: 246
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c351e839aeae05d40921532196e3ee8a
+      internalID: 643325007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_85
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 629
+        width: 249
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954fef78ade35ba46be2cabb6a0b86eb
+      internalID: 1516603143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_86
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 359
+        width: 275
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8788a082933b1d14ab0d3ebece2feabc
+      internalID: -209463097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_87
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 356
+        width: 238
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f5989b54496b0143b8ad4cdfbeb57d7
+      internalID: 1877925716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_88
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 363
+        width: 275
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baf23641943d7fd40b33ce51b66b5394
+      internalID: -1734321811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_89
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 365
+        width: 254
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 742dba873b24a5a4cbb642dc650d6ec6
+      internalID: 1295088114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_90
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 360
+        width: 239
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb7e79e37417a364d896c7cf9d927ef7
+      internalID: -200399736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_91
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 410
+        width: 285
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 053bb1daca15f8a4888b07ccb7eac0d3
+      internalID: -1115018929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_92
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 44
+        width: 265
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 423bc9b54e7d83f45925cf28e4a64695
+      internalID: 2082862703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_93
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 44
+        width: 277
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3d2e7f229a18c544ab2a85ec12d80b1
+      internalID: -1760143972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_94
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 46
+        width: 305
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca6f2304a33fb3d418e03a1fc5618aba
+      internalID: 94366943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_95
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 48
+        width: 305
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a01ee57d04ef1b4fa1c1869f4556665
+      internalID: 1235133266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_96
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 35
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4273a237846eb7d4dbad3c1404d08130
+      internalID: -461283875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_97
+      rect:
+        serializedVersion: 2
+        x: 2152
+        y: 35
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52012e99aaa9e84448d909a7df241c0e
+      internalID: -2067762510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_98
+      rect:
+        serializedVersion: 2
+        x: 2172
+        y: 35
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74370d9fa02d64642acbcc4df29f6648
+      internalID: 1568328028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_99
+      rect:
+        serializedVersion: 2
+        x: 2202
+        y: 35
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5947869bb5295ea4ba4a7cabe0db9227
+      internalID: 1258710235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_100
+      rect:
+        serializedVersion: 2
+        x: 2225
+        y: 35
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92bcd00553b209f4fa294b4d37c5d663
+      internalID: -1674514256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_101
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 35
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea6b4cc9fe4611f44842e01a3b6d105c
+      internalID: -1786791586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_102
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 33
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9891fbf1497486e42a4df285bbc459fc
+      internalID: -1215941576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_103
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96cba359f0fdcc6459c687349dbc860d
+      internalID: -465595518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_104
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 9
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d99c3abb5bc05444bc903f82aedfdb6
+      internalID: 144221429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_105
+      rect:
+        serializedVersion: 2
+        x: 2022
+        y: 9
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5faf3ce9f220b42479860dd5d6c889a2
+      internalID: 873101168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_106
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 7
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 780d9929c39555b41a835eef19528caf
+      internalID: 379817667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_107
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 7
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 883a4a0933ffcdd4dad84b7d879b92ed
+      internalID: -1627959054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_108
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 9
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0749e8c00559684a9395b2f52fb08fd
+      internalID: -2076756005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_109
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 9
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d03a1125316c2243b6afdea0729f823
+      internalID: -940104561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_110
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 9
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38bb00df7b39a3d44838b58836fd2e6c
+      internalID: -1559962457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_111
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 7
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4db6e53f7a120fd4891d3c10b472c5cc
+      internalID: 1531607384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_112
+      rect:
+        serializedVersion: 2
+        x: 2154
+        y: 9
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d0af3c011f23640abee3cc4b18af2c
+      internalID: 1685459134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_113
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 9
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c6435c4a61304a43bb6f1e0af7b65a2
+      internalID: 875429195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_114
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 9
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 288dc375aff73b744a3b97ab23fad9e8
+      internalID: -1276153530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_115
+      rect:
+        serializedVersion: 2
+        x: 2201
+        y: 9
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b669883a437ff4e9f3a03df6451f00
+      internalID: -1842333764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_116
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63de496e44aa0f34d883d996f2927d5a
+      internalID: 1462661020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_117
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 9
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab4d49e31cbbc344f930754f4371be4a
+      internalID: 1327033436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_118
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 7
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b99ee0cb9ef0574ab246ea4c9c85e61
+      internalID: -1539239272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
+        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_119
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 9
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be51f4e1654bbd4390864feeb7a5aa2
+      internalID: -490860844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_0: -1351654830
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_1: 986748564
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_10: 1262930032
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_100: -1674514256
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_101: -1786791586
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_102: -1215941576
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_103: -465595518
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_104: 144221429
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_105: 873101168
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_106: 379817667
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_107: -1627959054
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_108: -2076756005
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_109: -940104561
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_11: -1832434559
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_110: -1559962457
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_111: 1531607384
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_112: 1685459134
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_113: 875429195
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_114: -1276153530
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_115: -1842333764
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_116: 1462661020
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_117: 1327033436
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_118: -1539239272
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_119: -490860844
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_12: -640668560
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_13: -81795851
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_14: -2115400953
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_15: 247952377
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_16: 880320111
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_17: 1788068964
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_18: 431789775
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_19: 1499186205
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_2: -970172394
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_20: -1599397141
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_21: 255849927
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_22: 1887556934
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_23: 1144902065
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_24: 229598871
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_25: 274435936
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_26: 1335953700
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_27: 1663916901
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_28: -1732738983
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_29: 885664725
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_3: -1174318584
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_30: -472445181
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_31: 159238479
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_32: -1212931864
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_33: -719312425
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_34: 1602776959
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_35: -897407776
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_36: -271283178
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_37: -343066316
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_38: -1686145489
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_39: 414560580
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_40: -941883871
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_41: -772205394
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_42: -938003554
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_43: -978538740
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_44: -504292222
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_45: 1360835993
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_46: 263987359
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_47: 1249757601
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_48: 701153096
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_49: 973160605
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_50: -1618323925
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_51: -1441715583
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_52: -1866061737
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_53: -315119811
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_54: 856963247
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_55: 109076604
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_56: 1661911707
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_57: 1414444517
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_58: -1196677908
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_59: 191004419
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_60: 1439670204
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_61: -1957765803
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_62: 969346849
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_63: 1840213975
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_64: 950078587
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_65: 907029117
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_66: -101522027
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_67: -1139457413
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_68: -68508986
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_69: 523440655
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_7: 2096707533
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_70: 1435240989
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_71: -586443778
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_72: 1596140536
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_73: 157549009
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_74: 634089212
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_75: -348027816
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_76: -23073534
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_77: -1199159488
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_78: -1002514397
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_79: 653268347
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_8: 1416143016
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_80: 890372630
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_81: -1363512527
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_82: -1527427698
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_83: -190449185
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_84: 643325007
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_85: 1516603143
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_86: -209463097
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_87: 1877925716
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_88: -1734321811
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_89: 1295088114
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_9: -1952459499
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_90: -200399736
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_91: -1115018929
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_92: 2082862703
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_93: -1760143972
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_94: 94366943
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_95: 1235133266
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_96: -461283875
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_97: -2067762510
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_98: 1568328028
+      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_99: 1258710235
+      balloon_frame1: 846746310
+      balloon_frame2: -1508465714
+      balloon_frame3: 1394398274
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

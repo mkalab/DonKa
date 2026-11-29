@@ -1,0 +1,1872 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8f6c92b0f7011d43873110e1007f5a0, type: 3}
+  m_Name: Kenshi Yonezu - KICK BACK (TV Size) (Reform) [Kirishima-'s Normal]
+  m_EditorClassIdentifier: 
+  music: {fileID: 8300000, guid: 05c1c4137c98e874ca0205872708afa6, type: 3}
+  notes:
+  - timeMs: 499
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 793
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 1087
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 1381
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 1528
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 1822
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 2116
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 2410
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 2851
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 3145
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 3439
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 3733
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 3880
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 4174
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 4469
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 4616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 4910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 5057
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 5204
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 5498
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 5793
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 6087
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 6233
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 6527
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 6821
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 7115
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 7556
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 7850
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 8146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 8440
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 8587
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 8881
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 9028
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 9322
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 9615
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 9762
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 9910
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 10177
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 10351
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 10499
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 10766
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 11087
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 11234
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 11381
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 11675
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 11969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 12116
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 12263
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 12530
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 12704
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 12851
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 13118
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 13440
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 13587
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 13734
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 14028
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 14322
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 14469
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 14616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 14883
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 15057
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 15204
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 15471
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 15793
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 15940
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 16087
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 16381
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 16675
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 16822
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 16969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 17236
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 17410
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 17557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 17824
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 18146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 18293
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 18440
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 18707
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 18881
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 19175
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 19322
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 19616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 19910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 20057
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 20351
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 20645
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 20793
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 20940
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 21234
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 21381
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 21528
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 21822
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 22116
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 22410
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 22557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 22704
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 22851
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 23146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 23293
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 23587
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 23734
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 23881
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 24028
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 24322
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 24616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 24763
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 25057
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 25351
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 25499
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 25646
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 25940
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 26087
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 26234
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 26528
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 26675
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 26822
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 27116
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 27410
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 27704
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 27999
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 28293
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 28587
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 28734
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 28881
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 29175
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 29322
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 29469
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 29763
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 30057
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 30204
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 30351
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 30498
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 30646
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 30940
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 31234
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 31381
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 31675
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 31822
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 31969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 32116
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 32410
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 32557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 32851
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 32998
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 33146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 33293
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 33440
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 33734
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 34028
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 34175
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 34322
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 34470
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 34616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 34910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 35204
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 35499
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 35793
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 36087
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 36381
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 36528
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 36749
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 36969
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 37116
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 37410
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 37557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 37851
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 37998
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 38146
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 38440
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 38734
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 38881
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 39028
+    type: 4
+    size: 0
+    endTimeMs: 39616
+    hitCount: 0
+  - timeMs: 39910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 40204
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 40499
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 40793
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 41087
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 41381
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 41675
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 41969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 42116
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 42263
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 42410
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 42557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 42851
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 43145
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 43440
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 43734
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 44028
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 44175
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 44469
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 44616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 44910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 45057
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 45204
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 45498
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 45793
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 46087
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 46234
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 46381
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 46675
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 46969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 47263
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 47410
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 47557
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 47851
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 48146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 48342
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 48538
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 48734
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 49028
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 49322
+    type: 4
+    size: 0
+    endTimeMs: 50793
+    hitCount: 0
+  - timeMs: 51969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 52263
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 52557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 52824
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 52999
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 53146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 53293
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 53587
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 53854
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 54028
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 54175
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 54322
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 54469
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 54616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 54910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 55204
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 55351
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 55498
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 55645
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 55940
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 56207
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 56381
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 56675
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 56969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 57116
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 57263
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 57557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 57704
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 57851
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 57998
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 58146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 58413
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 58587
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 58734
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 59028
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 59295
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 59616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 59763
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 59910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 60057
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 60204
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 60351
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 60618
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 60793
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 61087
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 61234
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 61381
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 61528
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 61675
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 61969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 62236
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 62410
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 62557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 62705
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 62999
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 63266
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 63440
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 63587
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 63734
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 63881
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 64028
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 64322
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 64616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 64763
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 64910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 65057
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 65351
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 65499
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 65793
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 65940
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 66207
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 66381
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 66528
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 66675
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 66969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 67116
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 67263
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 67410
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 67557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 67824
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 67999
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 68146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 68440
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 68587
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 68734
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 69028
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 69322
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 69469
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 69616
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 69763
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 69910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 70177
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 70352
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 70499
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 70793
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 70940
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 71087
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 71381
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 71528
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 71675
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 71822
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 71969
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 72263
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 72410
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 72557
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 72704
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 72851
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 73146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 73293
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 73440
+    type: 0
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 73734
+    type: 4
+    size: 0
+    endTimeMs: 74322
+    hitCount: 0
+  - timeMs: 74616
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 74910
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 75204
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 75498
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 75793
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 76060
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 76234
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 76382
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 76649
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 76970
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 77117
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 77264
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 77558
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 77852
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 77999
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 78146
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 78413
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 78587
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 78734
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 79001
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 79323
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 79470
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 79617
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 79911
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 80205
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 80352
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 80499
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 80766
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 80940
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 81088
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 81355
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 81676
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 81823
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 81970
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 82264
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 82558
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 82705
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 82852
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 83119
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 83293
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 83440
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 83707
+    type: 1
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 83871
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 84170
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 84480
+    type: 3
+    size: 0
+    endTimeMs: 0
+    hitCount: 0
+  - timeMs: 84790
+    type: 6
+    size: 0
+    endTimeMs: 85904
+    hitCount: 0
+  timing:
+  - timeMs: 499
+    beatLengthMs: 294.11765
+  - timeMs: 83871
+    beatLengthMs: 294.11765
+  - timeMs: 84170
+    beatLengthMs: 342.85715
+  - timeMs: 84480
+    beatLengthMs: 342.85715
+  - timeMs: 84790
+    beatLengthMs: 342.85715
