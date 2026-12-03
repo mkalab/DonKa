@@ -4767,3 +4767,5 @@ MonoBehaviour:
   timing:
   - timeMs: 2436
     beatLengthMs: 344.82758
+  kiai: []
+  typeTest: 

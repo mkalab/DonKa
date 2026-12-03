@@ -5,33 +5,30 @@ namespace DonKa
 {
     public class AutoPlayer : MonoBehaviour
     {
-        [SerializeField] SongClock clock;
-        [SerializeField] NoteManager notes;
-        [SerializeField] InputHandler input;
-        [SerializeField] JudgementSystem judgement;
-
-        [Header("Cài đặt")]
-        [SerializeField] bool autoPlay = true;
+        [SerializeField] private SongClock clock;
+        [SerializeField] private NoteManager notes;
+        [SerializeField] private InputHandler input;
+        [SerializeField] private bool autoPlay = true;
         [SerializeField] KeyCode toggleKey = KeyCode.F1;
 
-        [SerializeField] float hitOffsetMs = 0f;
+        [SerializeField] private float hitOffsetMs = 0f;
 
         [Tooltip("Khoảng cách giữa 2 lần đập trong drumroll (ms).")]
-        [SerializeField] float drumrollIntervalMs = 60f;
+        [SerializeField] private float drumrollIntervalMs = 60f;
 
-        int index;               // note tiếp theo cần xử lý
-        int rollIndex = -1;      // note dài đang được đập
-        int rollHits;
-        bool wasPlaying;
+        private int _index;               // note tiếp theo cần xử lý
+        private int _rollIndex = -1;      // note dài đang được đập
+        private int _rollHits;
+        bool _wasPlaying;
 
         // Thống kê
-        int good, ok, bad, miss;
-        double deltaSum, deltaAbsMax;
-        int deltaCount;
-        int loggedProblems;
+        private int _good, _ok, _bad, _miss;
+        private double _deltaSum, _deltaAbsMax;
+        private int _deltaCount;
+        private int _loggedProblems;
 
-        void OnEnable() { judgement.OnJudged += OnJudged; }
-        void OnDisable() { judgement.OnJudged -= OnJudged; }
+        void OnEnable() { JudgementSystem.Instance.OnJudged += OnJudged; }
+        void OnDisable() { JudgementSystem.Instance.OnJudged -= OnJudged; }
 
         void Update()
         {
@@ -41,8 +38,8 @@ namespace DonKa
                 if (autoPlay && clock.IsPlaying) SkipPast(clock.SongTimeMs - hitOffsetMs);
             }
 
-            if (!clock.IsPlaying) { wasPlaying = false; return; }
-            if (!wasPlaying) { wasPlaying = true; ResetRun(); }
+            if (!clock.IsPlaying) { _wasPlaying = false; return; }
+            if (!_wasPlaying) { _wasPlaying = true; ResetRun(); }
 
             if (!autoPlay) return;
 
@@ -52,9 +49,9 @@ namespace DonKa
             double time = clock.SongTimeMs - hitOffsetMs;
             var list = chart.notes;
 
-            while (index < list.Count)
+            while (_index < list.Count)
             {
-                NoteData n = list[index];
+                NoteData n = list[_index];
                 if (time < n.timeMs) break;
 
                 // Note thường: gõ 1 lần, Don/BigDon -> Don, Ka/BigKa -> Ka
@@ -64,14 +61,14 @@ namespace DonKa
                     input.Simulate(don ? DrumInput.Don : DrumInput.Ka);
                     if(n.type == NoteType.BigDon || n.type == NoteType.BigKa)
                         input.Simulate(don ? DrumInput.Don : DrumInput.Ka);
-                    index++;
+                    _index++;
                     continue;
                 }
 
                 // Note dài: gõ lặp lại trong [timeMs, endTimeMs]
-                if (time > n.endTimeMs) { index++; continue; }
+                if (time > n.endTimeMs) { _index++; continue; }
 
-                if (rollIndex != index) { rollIndex = index; rollHits = 0; }
+                if (_rollIndex != _index) { _rollIndex = _index; _rollHits = 0; }
 
                 bool balloon = n.type == NoteType.Balloon;
 
@@ -81,12 +78,12 @@ namespace DonKa
                     : drumrollIntervalMs;
                 interval = Math.Max(1.0, interval);
 
-                while (time >= n.timeMs + rollHits * interval &&
+                while (time >= n.timeMs + _rollHits * interval &&
                        time <= n.endTimeMs &&
-                       (!balloon || rollHits < n.hitCount))
+                       (!balloon || _rollHits < n.hitCount))
                 {
-                    input.Simulate(rollHits % 2 == 0 ? DrumInput.Don : DrumInput.Ka);
-                    rollHits++;
+                    input.Simulate(_rollHits % 2 == 0 ? DrumInput.Don : DrumInput.Ka);
+                    _rollHits++;
                 }
 
                 break;   // chờ khung hình sau, hoặc chờ note dài này hết giờ
@@ -95,14 +92,14 @@ namespace DonKa
 
         void ResetRun()
         {
-            index = 0;
-            rollIndex = -1;
-            rollHits = 0;
+            _index = 0;
+            _rollIndex = -1;
+            _rollHits = 0;
 
-            good = ok = bad = miss = 0;
-            deltaSum = deltaAbsMax = 0;
-            deltaCount = 0;
-            loggedProblems = 0;
+            _good = _ok = _bad = _miss = 0;
+            _deltaSum = _deltaAbsMax = 0;
+            _deltaCount = 0;
+            _loggedProblems = 0;
         }
 
         // Bật lại giữa chừng: bỏ qua những note đã trôi qua để không gõ dồn một loạt
@@ -112,49 +109,49 @@ namespace DonKa
             if (chart == null) return;
 
             var list = chart.notes;
-            while (index < list.Count)
+            while (_index < list.Count)
             {
-                NoteData n = list[index];
+                NoteData n = list[_index];
                 double end = n.type < NoteType.Drumroll ? n.timeMs : n.endTimeMs;
                 if (end >= time) break;
-                index++;
+                _index++;
             }
-            rollIndex = -1;
+            _rollIndex = -1;
         }
 
         void OnJudged(Judgement j, double deltaMs)
         {
             switch (j)
             {
-                case Judgement.Good: good++; break;
-                case Judgement.Ok: ok++; break;
-                case Judgement.Bad: bad++; break;
-                default: miss++; break;
+                case Judgement.Good: _good++; break;
+                case Judgement.Ok: _ok++; break;
+                case Judgement.Bad: _bad++; break;
+                default: _miss++; break;
             }
 
             if (j != Judgement.Miss)
             {
-                deltaSum += deltaMs;
-                deltaCount++;
-                deltaAbsMax = Math.Max(deltaAbsMax, Math.Abs(deltaMs));
+                _deltaSum += deltaMs;
+                _deltaCount++;
+                _deltaAbsMax = Math.Max(_deltaAbsMax, Math.Abs(deltaMs));
             }
 
             // Bot chơi mà vẫn có Ok/Bad/Miss nghĩa là có chỗ lệch: ghi lại vài lần đầu để dễ truy
-            if (autoPlay && j != Judgement.Good && loggedProblems < 20)
+            if (autoPlay && j != Judgement.Good && _loggedProblems < 20)
             {
-                loggedProblems++;
+                _loggedProblems++;
                 Debug.Log($"[AutoPlay] {j} (Δ={deltaMs:+0.0;-0.0;0.0} ms) tại songTime={clock.SongTimeMs:0} ms", this);
             }
         }
 
         void OnGUI()
         {
-            double mean = deltaCount > 0 ? deltaSum / deltaCount : 0;
+            double mean = _deltaCount > 0 ? _deltaSum / _deltaCount : 0;
 
             GUI.Label(new Rect(10, 55, 800, 25),
                 $"AutoPlay {(autoPlay ? "BẬT" : "TẮT")} (phím {toggleKey}) | đánh lệch {hitOffsetMs:+0;-0;0} ms");
             GUI.Label(new Rect(10, 75, 800, 25),
-                $"Good {good} | Ok {ok} | Bad {bad} | Miss {miss} | Δ trung bình {mean:+0.0;-0.0;0.0} ms | Δ lớn nhất {deltaAbsMax:0} ms");
+                $"Good {_good} | Ok {_ok} | Bad {_bad} | Miss {_miss} | Δ trung bình {mean:+0.0;-0.0;0.0} ms | Δ lớn nhất {_deltaAbsMax:0} ms");
         }
     }
 }

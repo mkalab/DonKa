@@ -26,7 +26,7 @@ namespace DonKa
         {
             if (audioSource == null) return;
 
-            audioSource.Stop();
+            // audioSource.Stop();
             audioSource.pitch = 1f;
             audioSource.Play();
         }

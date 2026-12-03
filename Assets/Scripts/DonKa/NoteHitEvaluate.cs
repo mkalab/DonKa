@@ -4,7 +4,6 @@ namespace DonKa
 {
     public class NoteHitEvaluate : MonoBehaviour
     {
-        [SerializeField] private JudgementSystem judgement;
         [SerializeField] private SpriteRenderer targetRenderer;
         [SerializeField] private Sprite good;
         [SerializeField] private Sprite ok;
@@ -42,14 +41,14 @@ namespace DonKa
 
         private void OnEnable()
         {
-            if (judgement != null)
-                judgement.OnJudged += OnJudged;
+            if (JudgementSystem.Instance != null)
+                JudgementSystem.Instance.OnJudged += OnJudged;
         }
 
         private void OnDisable()
         {
-            if (judgement != null)
-                judgement.OnJudged -= OnJudged;
+            if (JudgementSystem.Instance != null)
+                JudgementSystem.Instance.OnJudged -= OnJudged;
         }
 
         private void Update()

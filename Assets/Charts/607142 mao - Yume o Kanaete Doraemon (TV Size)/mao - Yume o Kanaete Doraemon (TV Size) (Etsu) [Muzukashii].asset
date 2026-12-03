@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8f6c92b0f7011d43873110e1007f5a0, type: 3}
   m_Name: mao - Yume o Kanaete Doraemon (TV Size) (Etsu) [Muzukashii]
   m_EditorClassIdentifier: 
-  music: {fileID: 8300000, guid: c2fc588cbe17fcd41a2333be2cd77248, type: 3}
+  music: {fileID: 8300000, guid: a3a2dde090db36f46ad1594b7dc38f4e, type: 3}
   notes:
   - timeMs: 634
     type: 0
@@ -1122,3 +1122,7 @@ MonoBehaviour:
   timing:
   - timeMs: 635
     beatLengthMs: 487.80487
+  kiai:
+  - startMs: 55269
+    endMs: 82586
+  typeTest: 

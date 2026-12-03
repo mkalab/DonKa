@@ -1,4 +1,3 @@
-using System.Text;
 using TMPro;
 using UnityEngine;
 
@@ -6,9 +5,7 @@ namespace DonKa
 {
     public class DrumrollCounter : MonoBehaviour
     {
-        [SerializeField] private JudgementSystem judgement;
         [SerializeField] private GameObject root;
-        [SerializeField] private Animator animator;
         [SerializeField] private TMP_Text countTexts;
         [SerializeField] private int firstDigitSpriteIndex;
         [SerializeField] private string showState;
@@ -19,6 +16,9 @@ namespace DonKa
         [SerializeField] private Transform popTarget;
         [SerializeField] private float popDuration = 0.12f;
         [SerializeField] private AnimationCurve popCurve = AnimationCurve.EaseInOut(0f, 1.3f, 1f, 1f);
+        [SerializeField, Range(0f, 3f)] private float popStrength = 1f;
+
+        private Animator _animator;
 
         private enum Phase
         {
@@ -28,8 +28,7 @@ namespace DonKa
             Hiding
         }
 
-        private readonly StringBuilder _builder = new StringBuilder();
-        private readonly string[] _digitTags = new string[10];
+        private SpriteDigitTextHelper _digitText;
         private Phase _phase;
         private int _showHash;
         private int _hitHash;
@@ -41,32 +40,30 @@ namespace DonKa
 
         private void Awake()
         {
-            for (int i = 0; i < _digitTags.Length; i++)
-            {
-                _digitTags[i] = $"<sprite index={firstDigitSpriteIndex + i}>";
-            }
+            _digitText = new SpriteDigitTextHelper(countTexts, firstDigitSpriteIndex);
 
             _showHash = ToHash(showState);
             //_hitHash = ToHash(hitState);
             _hideHash = ToHash(hideState);
 
             if (popTarget != null)
-                _textPopAnimation = new TextPopAnimationHelper(popTarget, popDuration, popCurve);
+                _textPopAnimation = new TextPopAnimationHelper(popTarget, popDuration, popCurve, popStrength);
 
             root.SetActive(false);
             _isShowed = false;
+            _animator = root.GetComponent<Animator>();
         }
 
         private void OnEnable()
         {
-            judgement.OnDrumrollHit += OnHit;
-            judgement.OnDrumrollEnd += OnEnd;
+            JudgementSystem.Instance.OnDrumrollHit += OnHit;
+            JudgementSystem.Instance.OnDrumrollEnd += OnEnd;
         }
 
         private void OnDisable()
         {
-            judgement.OnDrumrollHit -= OnHit;
-            judgement.OnDrumrollEnd -= OnEnd;
+            JudgementSystem.Instance.OnDrumrollHit -= OnHit;
+            JudgementSystem.Instance.OnDrumrollEnd -= OnEnd;
         }
 
         private void Update()
@@ -131,15 +128,7 @@ namespace DonKa
 
         private void SetCount(int hits)
         {
-            _builder.Clear();
-            AppendDigits(hits);
-            countTexts.SetText(_builder);
-        }
-
-        private void AppendDigits(int value)
-        {
-            if (value >= 10) AppendDigits(value / 10);
-            _builder.Append(_digitTags[value % 10]);
+            _digitText.SetValue(hits);
         }
 
         private void StartPop()
@@ -163,23 +152,23 @@ namespace DonKa
 
         private bool IsFinished(int hash)
         {
-            AnimatorStateInfo info = animator.GetCurrentAnimatorStateInfo(0);
+            AnimatorStateInfo info = _animator.GetCurrentAnimatorStateInfo(0);
             return info.shortNameHash == hash && info.normalizedTime >= 1f;
         }
 
         private bool Play(int hash, string stateName)
         {
-            if (hash == 0 || animator == null) return false;
+            if (hash == 0 || _animator == null) return false;
 
-            if (!animator.HasState(0, hash))
+            if (!_animator.HasState(0, hash))
             {
                 if (!_warned) Debug.LogWarning($"[DrumrollCounter] Controller không có state '{stateName}'.", this);
                 _warned = true;
                 return false;
             }
 
-            animator.Play(hash, 0, 0f);
-            animator.Update(0f);
+            _animator.Play(hash, 0, 0f);
+            _animator.Update(0f);
             return true;
         }
     }

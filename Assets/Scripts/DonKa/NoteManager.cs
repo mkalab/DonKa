@@ -28,6 +28,12 @@ namespace DonKa
         [Header("Animation Sync")]
         [SerializeField] private float animLoopBeats = 1f;
 
+        public event Action onNoteSpawn;
+        public event Action OnNotesStarted;
+        public event Action OnNotesFinished;
+        private bool _startToSpawn;
+        private bool _notesFinished;
+
         private readonly List<NoteView> activeNotes = new List<NoteView>();
         private readonly Dictionary<NoteType, ObjectPool<NoteView>> pools = new Dictionary<NoteType, ObjectPool<NoteView>>();
         private int _nextIndex;
@@ -35,12 +41,22 @@ namespace DonKa
         private float _hitX, _spawnX, _de_spawnX;
         private float _laneY, _laneZ;
         private bool _isLayoutCached;
+        private Vector2 _balloonStop;
+        [SerializeField] private Transform balloonAnchor; 
 
         public IReadOnlyList<NoteView> ActiveNotes => activeNotes;
         public ChartData Chart => _chart;
+        public static NoteManager Instance;
 
         void Awake()
         {
+            if(Instance != null)
+            {
+                Destroy(gameObject);
+                return;
+            }
+            Instance = this;
+
             if (visuals == null)
             {
                 Debug.LogError("[NoteManager] Chưa gán Note Visual Set.", this);
@@ -66,6 +82,8 @@ namespace DonKa
                 if (!pools.ContainsKey(type))
                     Debug.LogWarning($"[NoteManager] Note Visual Set chưa có prefab cho {type}.", this);
             }
+
+            _startToSpawn = false;
         }
 
         void Start()
@@ -77,7 +95,10 @@ namespace DonKa
         {
             _chart = data;
             _nextIndex = 0;
+            _startToSpawn = false;
+            _notesFinished = false;
             labels = labelRule != null ? labelRule.Classify(data) : null;
+            if (moodSource != null) moodSource.Init(data);
         }
 
         public void CacheLayout()
@@ -90,6 +111,10 @@ namespace DonKa
             _hitX = marker.center.x;
             _laneY = marker.center.y;
             _laneZ = hitMarkerRenderer.transform.position.z;
+            
+            _balloonStop = balloonAnchor != null
+                ? (Vector2)balloonAnchor.position
+                : new Vector2(_hitX, _laneY);
 
             float margin = marker.extents.x;
             _spawnX = lane.max.x + margin;
@@ -100,7 +125,7 @@ namespace DonKa
 
         void Update()
         {
-            if (!clock.IsPlaying) return;
+            if (!clock.IsPlaying || _chart == null) return;
             if (!_isLayoutCached) CacheLayout();
 
             double time = clock.SongTimeMs;
@@ -118,9 +143,14 @@ namespace DonKa
                 _nextIndex++;
             }
 
-            double loops = _chart.BeatAt(time) / Mathf.Max(0.01f, animLoopBeats);
-            float phase = (float)(loops - Math.Floor(loops));
-            var ctx = new ScrollContext(time, _hitX, _spawnX, approachTimeMs, _laneY, _laneZ, phase);
+            if (!_notesFinished && _nextIndex >= _chart.notes.Count && activeNotes.Count == 0)
+            {
+                _notesFinished = true;
+                OnNotesFinished?.Invoke();
+            }
+
+            float phase = BeatClock.Instance.Phase(animLoopBeats);
+            var ctx = new ScrollContext(time, _hitX, _spawnX, _balloonStop, approachTimeMs, _laneY, _laneZ, phase);
             for (int i = 0; i < activeNotes.Count; i++)
             {
                 NoteView note = activeNotes[i];
@@ -138,6 +168,7 @@ namespace DonKa
                 Debug.LogWarning($"[NoteManager] Bỏ qua note {data.type} tại {data.timeMs} ms: chưa có prefab.", this);
                 return;
             }
+        
 
             NoteView view = pool.Get();
             var style = new NoteStyle
@@ -147,6 +178,13 @@ namespace DonKa
             };
             view.Bind(data, style);
             activeNotes.Add(view);
+
+            if (!_startToSpawn)
+            {
+                _startToSpawn = true;
+                OnNotesStarted?.Invoke();
+            }
+            onNoteSpawn?.Invoke();
         }
 
         public void Release(NoteView view)

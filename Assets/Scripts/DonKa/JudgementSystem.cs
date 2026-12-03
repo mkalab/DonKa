@@ -14,11 +14,12 @@ namespace DonKa
         Miss
     }
 
+    [DefaultExecutionOrder(-100)]
 
     public class JudgementSystem : MonoBehaviour
     {
         [SerializeField] private SongClock clock;
-        [SerializeField] private NoteManager notes;
+        //[SerializeField] private NoteManager notes;
         [SerializeField] private InputHandler input;
         [SerializeField] private JudgementConfig config;
         public JudgementConfig Config => config;
@@ -57,7 +58,7 @@ namespace DonKa
         {
             if (Instance != null)
             {
-                Destroy(gameObject);
+                Destroy(this);
                 return;
             }
             Instance = this;
@@ -83,7 +84,7 @@ namespace DonKa
         // Note dài hết thời lượng: đánh dấu xong để NoteManager thu hồi. Balloon chưa đủ số lần đập thì tính là Miss.
         void FinishEndedLongNotes(double time)
         {
-            var activeNotesList = notes.ActiveNotes;
+            var activeNotesList = NoteManager.Instance.ActiveNotes;
             for (int i = 0; i < activeNotesList.Count; i++)
             {
                 NoteView noteView = activeNotesList[i];
@@ -147,7 +148,7 @@ namespace DonKa
             else if (abs <= config.okWindowMs) judgement = Judgement.Ok;
             else judgement = Judgement.Bad;
 
-            if (matches) notes.Release(noteView);
+            if (matches) NoteManager.Instance.Release(noteView);
             else noteView.Judged = true;
             OnJudged?.Invoke(judgement, delta);
 
@@ -171,7 +172,7 @@ namespace DonKa
         // Note dài đang diễn ra tại thời điểm time (chưa xong), hoặc null
         NoteView CurrentLongNote(double time)
         {
-            var list = notes.ActiveNotes;
+            var list = NoteManager.Instance.ActiveNotes;
             for (int i = 0; i < list.Count; i++)
             {
                 NoteView noteView = list[i];
@@ -213,7 +214,7 @@ namespace DonKa
         // Note THƯỜNG chưa chấm sớm nhất (bỏ qua note dài). Active theo thứ tự thời gian nên chỉ cần quét từ đầu.
         NoteView FirstPending()
         {
-            var list = notes.ActiveNotes;
+            var list = NoteManager.Instance.ActiveNotes;
             for (int i = 0; i < list.Count; i++)
                 if (!list[i].Judged && !list[i].IsLong) return list[i];
             return null;

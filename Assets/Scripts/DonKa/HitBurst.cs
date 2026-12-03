@@ -13,8 +13,6 @@ namespace DonKa
             public string small;
             public string big;
         }
-
-        [SerializeField] private JudgementSystem judgement;
         [SerializeField] private SpriteRenderer anchor;
 
         [SerializeField] private BurstView prefab;
@@ -56,12 +54,12 @@ namespace DonKa
         }
 
         void OnEnable() 
-        { 
-            judgement.OnNoteHit += OnNoteHit; 
+        {
+            JudgementSystem.Instance.OnNoteHit += OnNoteHit; 
         }
         void OnDisable() 
-        { 
-            judgement.OnNoteHit -= OnNoteHit; 
+        {
+            JudgementSystem.Instance.OnNoteHit -= OnNoteHit; 
         }
 
         void OnNoteHit(Judgement j, NoteType type)

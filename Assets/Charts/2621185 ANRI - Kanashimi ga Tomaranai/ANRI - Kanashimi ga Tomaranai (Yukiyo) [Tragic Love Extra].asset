@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8f6c92b0f7011d43873110e1007f5a0, type: 3}
   m_Name: ANRI - Kanashimi ga Tomaranai (Yukiyo) [Tragic Love Extra]
   m_EditorClassIdentifier: 
-  music: {fileID: 8300000, guid: 331c926d2a55b524b861e72a9f151db8, type: 3}
+  music: {fileID: 8300000, guid: 6c4d192928449d840875ff7256b066e0, type: 3}
   notes:
   - timeMs: 268
     type: 1
@@ -5341,3 +5341,89 @@ MonoBehaviour:
     beatLengthMs: 451.7052
   - timeMs: 258217
     beatLengthMs: 458.6104
+  kiai:
+  - startMs: 31117
+    endMs: 32921
+  - startMs: 32921
+    endMs: 36568
+  - startMs: 36568
+    endMs: 39293
+  - startMs: 39293
+    endMs: 40214
+  - startMs: 40214
+    endMs: 43836
+  - startMs: 43836
+    endMs: 44303
+  - startMs: 44303
+    endMs: 45641
+  - startMs: 45641
+    endMs: 47477
+  - startMs: 47477
+    endMs: 52922
+  - startMs: 52922
+    endMs: 54751
+  - startMs: 54751
+    endMs: 59278
+  - startMs: 116475
+    endMs: 118305
+  - startMs: 118305
+    endMs: 124667
+  - startMs: 124667
+    endMs: 125593
+  - startMs: 125593
+    endMs: 127878
+  - startMs: 127878
+    endMs: 129232
+  - startMs: 129232
+    endMs: 131052
+  - startMs: 176441
+    endMs: 178291
+  - startMs: 178291
+    endMs: 180099
+  - startMs: 180099
+    endMs: 185535
+  - startMs: 185535
+    endMs: 187361
+  - startMs: 187361
+    endMs: 190985
+  - startMs: 190985
+    endMs: 194633
+  - startMs: 194633
+    endMs: 198255
+  - startMs: 198255
+    endMs: 201903
+  - startMs: 201903
+    endMs: 205522
+  - startMs: 205522
+    endMs: 207345
+  - startMs: 207345
+    endMs: 208250
+  - startMs: 208471
+    endMs: 209135
+  - startMs: 210756
+    endMs: 210989
+  - startMs: 212121
+    endMs: 212800
+  - startMs: 214403
+    endMs: 214632
+  - startMs: 216235
+    endMs: 216464
+  - startMs: 223693
+    endMs: 229155
+  - startMs: 229155
+    endMs: 230961
+  - startMs: 230961
+    endMs: 236407
+  - startMs: 236407
+    endMs: 238188
+  - startMs: 238188
+    endMs: 238660
+  - startMs: 238660
+    endMs: 240027
+  - startMs: 240027
+    endMs: 247320
+  - startMs: 247320
+    endMs: 250948
+  - startMs: 250948
+    endMs: 252741
+  typeTest: 

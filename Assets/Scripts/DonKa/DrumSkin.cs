@@ -2,7 +2,6 @@ using UnityEngine;
 
 namespace DonKa
 {
-    /// 7 sprite của trống. Quyết định "đang ở trạng thái nào thì dùng sprite nào" nằm ở đây, không nằm trong code điều khiển.
     [CreateAssetMenu(menuName = "ScriptableObject/DonKa/Drum Skin", fileName = "DrumSkin")]
     public class DrumSkin : ScriptableObject
     {
@@ -23,7 +22,6 @@ namespace DonKa
                 if (leftDrum == DrumInput.Don && rightDrum == DrumInput.Don) return bothDon != null ? bothDon : idle;
                 if (leftDrum == DrumInput.Ka && rightDrum == DrumInput.Ka) return bothKa != null ? bothKa : idle;
 
-                // Don một bên, Ka một bên: không có sprite riêng => lấy cú đánh sau cùng
                 return Single(lastSide, lastDrum);
             }
 

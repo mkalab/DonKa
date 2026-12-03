@@ -23,7 +23,6 @@ namespace DonKa
             public Sprite bigKa;
         }
 
-        [SerializeField] private JudgementSystem judgement;
         [SerializeField] private SpriteRenderer anchor;
         [SerializeField] private NoteFlyView prefab;
         [SerializeField] private NoteSprites sprites;
@@ -33,6 +32,7 @@ namespace DonKa
         [SerializeField] private float maxLifetime = 2f;
 
         public event Action Arrived;
+        public event Action BigLaunched;   
 
         private readonly List<NoteFlyView> _active = new List<NoteFlyView>();
         private ObjectPool<NoteFlyView> _pool;
@@ -40,7 +40,7 @@ namespace DonKa
 
         private void Awake()
         {
-            _stateHash = Animator.StringToHash(stateName);
+            _stateHash = AnimHashes.Get(stateName);
 
             _pool = new ObjectPool<NoteFlyView>(
                 createFunc: () => Instantiate(prefab, transform),
@@ -52,16 +52,19 @@ namespace DonKa
 
         private void OnEnable()
         {
-            judgement.OnNoteHit += OnNoteHit;
-            judgement.OnLongHit += OnLongHit;
-            judgement.OnBalloonEnd += OnBalloonEnd;
+            JudgementSystem.Instance.OnNoteHit += OnNoteHit;
+            JudgementSystem.Instance.OnLongHit += OnLongHit;
+            JudgementSystem.Instance.OnBalloonEnd += OnBalloonEnd;
         }
 
         private void OnDisable()
         {
-            judgement.OnNoteHit -= OnNoteHit;
-            judgement.OnLongHit -= OnLongHit;
-            judgement.OnBalloonEnd -= OnBalloonEnd;
+            if (JudgementSystem.Instance != null)
+            {
+                JudgementSystem.Instance.OnNoteHit -= OnNoteHit;
+                JudgementSystem.Instance.OnLongHit -= OnLongHit;
+                JudgementSystem.Instance.OnBalloonEnd -= OnBalloonEnd;
+            }
         }
 
         private void Update()
@@ -96,7 +99,7 @@ namespace DonKa
 
         private void OnBalloonEnd(bool popped)
         {
-            if (popped && balloonTrigger == BalloonTrigger.OnPop) Spawn(sprites.bigDon);
+            // if (popped && balloonTrigger == BalloonTrigger.OnPop) Spawn(sprites.bigDon);
         }
 
         private Sprite SpriteFor(NoteType type)
@@ -125,6 +128,8 @@ namespace DonKa
             }
 
             _active.Add(view);
+
+            if (sprite == sprites.bigDon || sprite == sprites.bigKa) BigLaunched?.Invoke();
         }
     }
 }

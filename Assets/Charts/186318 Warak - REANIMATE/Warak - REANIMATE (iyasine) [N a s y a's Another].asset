@@ -3392,3 +3392,11 @@ MonoBehaviour:
   timing:
   - timeMs: 2436
     beatLengthMs: 344.82758
+  kiai:
+  - startMs: 46573
+    endMs: 67263
+  - startMs: 118298
+    endMs: 138987
+  - startMs: 140367
+    endMs: 145194
+  typeTest: 

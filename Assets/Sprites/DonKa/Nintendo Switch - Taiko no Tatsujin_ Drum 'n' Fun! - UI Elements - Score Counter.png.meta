@@ -373,7 +373,7 @@ TextureImporter:
         width: 1048
         height: 76
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -381,6 +381,90 @@ TextureImporter:
       bones: []
       spriteID: 8879a12e79a0f3148b85bff1a7de9c20
       internalID: -395677131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1751
+        width: 210
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9018d1aca1eab94a935999f2442b9b1
+      internalID: 1938703952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_2
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1421
+        width: 168
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f79d83ebdbb2bf44aa00e9aab248ec9
+      internalID: -1420495429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_3
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 1427
+        width: 153
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96f85ae8d90c43a468b0928af4a619e9
+      internalID: -2090202087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_4
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 107
+        width: 203
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 237785877ad5c5f4a943bb49b0cd0971
+      internalID: -1891543364
       vertices: []
       indices: 
       edges: []
@@ -407,6 +491,10 @@ TextureImporter:
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_7: 1720307315
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_8: 1530056093
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - UI Elements - Score Counter_9: -626997776
+      fire_1: 1938703952
+      fire_2: -1420495429
+      fire_3: -2090202087
+      fire_4: -1891543364
       score_bar_blank: -395677131
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

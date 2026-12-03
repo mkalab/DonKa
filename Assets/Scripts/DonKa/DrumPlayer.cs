@@ -4,10 +4,8 @@ namespace DonKa
 {
     public class DrumPlayer : MonoBehaviour
     {
-        [SerializeField] private JudgementSystem judgement;
-
-        void OnEnable() { judgement.OnDrumResolved += OnDrumResolved; }
-        void OnDisable() { judgement.OnDrumResolved -= OnDrumResolved; }
+        void OnEnable() { JudgementSystem.Instance.OnDrumResolved += OnDrumResolved; }
+        void OnDisable() { JudgementSystem.Instance.OnDrumResolved -= OnDrumResolved; }
 
         void OnDrumResolved(DrumInput drum, NoteType? matchedNote)
         {

@@ -7,6 +7,7 @@ namespace DonKa
     {
         private Donchan _donchan;
         private DonchanAnimation? _finishing;
+        // [SerializeField] private string releaseMarker = "release";
 
         public override bool IsDone => _finishing == null || _donchan.HasFinished(_finishing.Value);
 
@@ -14,6 +15,17 @@ namespace DonKa
         {
             _donchan = GetComponent<Donchan>();
         }
+
+        // private void OnEnable()  { _donchan.Marked = OnMarked; }
+        // private void OnDisable() { _donchan.Marked -= OnMarked; }
+
+        // private void OnMarked(string key)
+        // {
+        //     if (key == releaseMarker && _finishing == DonchanAnimation.Jump)
+        //     {
+        //         RaiseReleaseRequested();
+        //     }
+        // }
 
         public override void BeginBlow(float progress)
         {
@@ -36,7 +48,6 @@ namespace DonKa
         public override void Fail()
         {
             Finish(DonchanAnimation.BalloonSpitting);
-            _donchan.Play(DonchanAnimation.BalloonSpitting);
         }
 
         private void Finish(DonchanAnimation animation)

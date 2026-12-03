@@ -123,8 +123,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_0
+      name: 1_before_kiai_1
       rect:
         serializedVersion: 2
         x: 58
@@ -132,7 +131,7 @@ TextureImporter:
         width: 247
         height: 198
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -145,8 +144,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_1
+      name: 1_before_kiai_2
       rect:
         serializedVersion: 2
         x: 430
@@ -154,7 +152,7 @@ TextureImporter:
         width: 246
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -167,8 +165,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_2
+      name: 1_before_kiai_3
       rect:
         serializedVersion: 2
         x: 803
@@ -176,7 +173,7 @@ TextureImporter:
         width: 247
         height: 198
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -189,8 +186,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_3
+      name: 1_before_kiai_4
       rect:
         serializedVersion: 2
         x: 1171
@@ -198,7 +194,7 @@ TextureImporter:
         width: 246
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -219,7 +215,7 @@ TextureImporter:
         width: 238
         height: 197
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -240,7 +236,7 @@ TextureImporter:
         width: 251
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -261,7 +257,7 @@ TextureImporter:
         width: 297
         height: 190
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -283,7 +279,7 @@ TextureImporter:
         width: 247
         height: 194
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -305,7 +301,7 @@ TextureImporter:
         width: 248
         height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -327,7 +323,7 @@ TextureImporter:
         width: 265
         height: 185
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -340,8 +336,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_10
+      name: 1_beforekiai_1
       rect:
         serializedVersion: 2
         x: 64
@@ -349,7 +344,7 @@ TextureImporter:
         width: 246
         height: 207
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -362,8 +357,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_11
+      name: 1_beforekiai_2
       rect:
         serializedVersion: 2
         x: 422
@@ -371,7 +365,7 @@ TextureImporter:
         width: 257
         height: 238
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -384,8 +378,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_12
+      name: 1_beforekiai_3
       rect:
         serializedVersion: 2
         x: 802
@@ -393,7 +386,7 @@ TextureImporter:
         width: 246
         height: 224
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -406,8 +399,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_13
+      name: 1_beforekiai_4
       rect:
         serializedVersion: 2
         x: 1171
@@ -415,7 +407,7 @@ TextureImporter:
         width: 249
         height: 237
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -437,7 +429,7 @@ TextureImporter:
         width: 275
         height: 202
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -459,7 +451,7 @@ TextureImporter:
         width: 238
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -481,7 +473,7 @@ TextureImporter:
         width: 275
         height: 202
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -503,7 +495,7 @@ TextureImporter:
         width: 254
         height: 197
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -525,7 +517,7 @@ TextureImporter:
         width: 239
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -538,8 +530,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_19
+      name: 1_before_kiai_5
       rect:
         serializedVersion: 2
         x: 1872
@@ -547,7 +538,7 @@ TextureImporter:
         width: 285
         height: 187
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -560,8 +551,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_20
+      name: 1_beat_1
       rect:
         serializedVersion: 2
         x: 62
@@ -569,7 +559,7 @@ TextureImporter:
         width: 265
         height: 228
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -582,8 +572,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_21
+      name: 1_beat_2
       rect:
         serializedVersion: 2
         x: 435
@@ -591,7 +580,7 @@ TextureImporter:
         width: 277
         height: 225
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -604,8 +593,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_22
+      name: 1_beat_3
       rect:
         serializedVersion: 2
         x: 797
@@ -613,7 +601,7 @@ TextureImporter:
         width: 304
         height: 225
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -626,8 +614,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_23
+      name: 1_beat_4
       rect:
         serializedVersion: 2
         x: 1176
@@ -635,7 +622,7 @@ TextureImporter:
         width: 305
         height: 231
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -657,7 +644,7 @@ TextureImporter:
         width: 247
         height: 198
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -679,7 +666,7 @@ TextureImporter:
         width: 246
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -701,7 +688,7 @@ TextureImporter:
         width: 247
         height: 198
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -723,7 +710,7 @@ TextureImporter:
         width: 246
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -745,7 +732,7 @@ TextureImporter:
         width: 238
         height: 197
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -767,7 +754,7 @@ TextureImporter:
         width: 251
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -789,7 +776,7 @@ TextureImporter:
         width: 297
         height: 190
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -811,7 +798,7 @@ TextureImporter:
         width: 247
         height: 194
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -833,7 +820,7 @@ TextureImporter:
         width: 248
         height: 192
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -855,7 +842,7 @@ TextureImporter:
         width: 265
         height: 185
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -877,7 +864,7 @@ TextureImporter:
         width: 246
         height: 207
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -899,7 +886,7 @@ TextureImporter:
         width: 257
         height: 238
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -921,7 +908,7 @@ TextureImporter:
         width: 246
         height: 224
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -943,7 +930,7 @@ TextureImporter:
         width: 249
         height: 237
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -965,7 +952,7 @@ TextureImporter:
         width: 275
         height: 202
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -987,7 +974,7 @@ TextureImporter:
         width: 238
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1009,7 +996,7 @@ TextureImporter:
         width: 275
         height: 202
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1031,7 +1018,7 @@ TextureImporter:
         width: 254
         height: 197
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1053,7 +1040,7 @@ TextureImporter:
         width: 239
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1075,7 +1062,7 @@ TextureImporter:
         width: 285
         height: 187
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1097,7 +1084,7 @@ TextureImporter:
         width: 265
         height: 228
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1119,7 +1106,7 @@ TextureImporter:
         width: 277
         height: 225
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1141,7 +1128,7 @@ TextureImporter:
         width: 304
         height: 225
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1163,7 +1150,7 @@ TextureImporter:
         width: 305
         height: 231
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1185,7 +1172,7 @@ TextureImporter:
         width: 247
         height: 199
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1207,7 +1194,7 @@ TextureImporter:
         width: 247
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1229,7 +1216,7 @@ TextureImporter:
         width: 247
         height: 199
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1251,7 +1238,7 @@ TextureImporter:
         width: 247
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1273,7 +1260,7 @@ TextureImporter:
         width: 238
         height: 197
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1295,7 +1282,7 @@ TextureImporter:
         width: 251
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1317,7 +1304,7 @@ TextureImporter:
         width: 297
         height: 190
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1339,7 +1326,7 @@ TextureImporter:
         width: 247
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1361,7 +1348,7 @@ TextureImporter:
         width: 248
         height: 193
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1383,7 +1370,7 @@ TextureImporter:
         width: 266
         height: 185
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1405,7 +1392,7 @@ TextureImporter:
         width: 247
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1427,7 +1414,7 @@ TextureImporter:
         width: 257
         height: 238
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1449,7 +1436,7 @@ TextureImporter:
         width: 246
         height: 224
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1471,7 +1458,7 @@ TextureImporter:
         width: 249
         height: 238
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1493,7 +1480,7 @@ TextureImporter:
         width: 275
         height: 202
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1515,7 +1502,7 @@ TextureImporter:
         width: 238
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1537,7 +1524,7 @@ TextureImporter:
         width: 275
         height: 202
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1559,7 +1546,7 @@ TextureImporter:
         width: 254
         height: 198
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1581,7 +1568,7 @@ TextureImporter:
         width: 239
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1603,7 +1590,7 @@ TextureImporter:
         width: 285
         height: 187
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1625,7 +1612,7 @@ TextureImporter:
         width: 265
         height: 228
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1647,7 +1634,7 @@ TextureImporter:
         width: 277
         height: 225
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1669,7 +1656,7 @@ TextureImporter:
         width: 305
         height: 225
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1691,7 +1678,7 @@ TextureImporter:
         width: 305
         height: 231
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1713,7 +1700,7 @@ TextureImporter:
         width: 247
         height: 199
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1735,7 +1722,7 @@ TextureImporter:
         width: 247
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1757,7 +1744,7 @@ TextureImporter:
         width: 247
         height: 199
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1779,7 +1766,7 @@ TextureImporter:
         width: 247
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1801,7 +1788,7 @@ TextureImporter:
         width: 238
         height: 197
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1823,7 +1810,7 @@ TextureImporter:
         width: 251
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1845,7 +1832,7 @@ TextureImporter:
         width: 297
         height: 190
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1867,7 +1854,7 @@ TextureImporter:
         width: 247
         height: 196
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1889,7 +1876,7 @@ TextureImporter:
         width: 248
         height: 193
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1911,7 +1898,7 @@ TextureImporter:
         width: 266
         height: 185
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1933,7 +1920,7 @@ TextureImporter:
         width: 247
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1955,7 +1942,7 @@ TextureImporter:
         width: 257
         height: 238
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1977,7 +1964,7 @@ TextureImporter:
         width: 246
         height: 224
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1999,7 +1986,7 @@ TextureImporter:
         width: 249
         height: 238
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2021,7 +2008,7 @@ TextureImporter:
         width: 275
         height: 202
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2043,7 +2030,7 @@ TextureImporter:
         width: 238
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2065,7 +2052,7 @@ TextureImporter:
         width: 275
         height: 202
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2087,7 +2074,7 @@ TextureImporter:
         width: 254
         height: 198
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2109,7 +2096,7 @@ TextureImporter:
         width: 239
         height: 208
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2131,7 +2118,7 @@ TextureImporter:
         width: 285
         height: 187
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2153,7 +2140,7 @@ TextureImporter:
         width: 265
         height: 228
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2175,7 +2162,7 @@ TextureImporter:
         width: 277
         height: 225
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2197,7 +2184,7 @@ TextureImporter:
         width: 305
         height: 225
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2219,7 +2206,7 @@ TextureImporter:
         width: 305
         height: 231
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2241,7 +2228,7 @@ TextureImporter:
         width: 19
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2263,7 +2250,7 @@ TextureImporter:
         width: 19
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2285,7 +2272,7 @@ TextureImporter:
         width: 20
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2307,7 +2294,7 @@ TextureImporter:
         width: 22
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2329,7 +2316,7 @@ TextureImporter:
         width: 16
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2351,7 +2338,7 @@ TextureImporter:
         width: 6
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2373,7 +2360,7 @@ TextureImporter:
         width: 15
         height: 20
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2395,7 +2382,7 @@ TextureImporter:
         width: 6
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2417,7 +2404,7 @@ TextureImporter:
         width: 12
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2439,7 +2426,7 @@ TextureImporter:
         width: 6
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2461,7 +2448,7 @@ TextureImporter:
         width: 16
         height: 20
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2483,7 +2470,7 @@ TextureImporter:
         width: 17
         height: 20
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2505,7 +2492,7 @@ TextureImporter:
         width: 16
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2527,7 +2514,7 @@ TextureImporter:
         width: 17
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2549,7 +2536,7 @@ TextureImporter:
         width: 17
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2571,7 +2558,7 @@ TextureImporter:
         width: 16
         height: 20
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2593,7 +2580,7 @@ TextureImporter:
         width: 12
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2615,7 +2602,7 @@ TextureImporter:
         width: 16
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2637,7 +2624,7 @@ TextureImporter:
         width: 16
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2659,7 +2646,7 @@ TextureImporter:
         width: 17
         height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2681,7 +2668,7 @@ TextureImporter:
         width: 6
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2703,7 +2690,7 @@ TextureImporter:
         width: 16
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2725,7 +2712,7 @@ TextureImporter:
         width: 15
         height: 20
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2747,7 +2734,7 @@ TextureImporter:
         width: 14
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2770,9 +2757,19 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_0: -1351654830
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_1: 986748564
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_10: 1262930032
+      1_beat_1: -1599397141
+      1_beat_2: 255849927
+      1_beat_3: 1887556934
+      1_beat_4: 1144902065
+      1_before_kiai_1: -1351654830
+      1_before_kiai_2: 986748564
+      1_before_kiai_3: -970172394
+      1_before_kiai_4: -1174318584
+      1_before_kiai_5: 1499186205
+      1_beforekiai_1: 1262930032
+      1_beforekiai_2: -1832434559
+      1_beforekiai_3: -640668560
+      1_beforekiai_4: -81795851
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_100: -1674514256
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_101: -1786791586
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_102: -1215941576
@@ -2783,7 +2780,6 @@ TextureImporter:
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_107: -1627959054
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_108: -2076756005
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_109: -940104561
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_11: -1832434559
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_110: -1559962457
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_111: 1531607384
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_112: 1685459134
@@ -2794,26 +2790,17 @@ TextureImporter:
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_117: 1327033436
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_118: -1539239272
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_119: -490860844
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_12: -640668560
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_13: -81795851
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_14: -2115400953
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_15: 247952377
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_16: 880320111
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_17: 1788068964
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_18: 431789775
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_19: 1499186205
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_2: -970172394
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_20: -1599397141
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_21: 255849927
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_22: 1887556934
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_23: 1144902065
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_24: 229598871
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_25: 274435936
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_26: 1335953700
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_27: 1663916901
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_28: -1732738983
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_29: 885664725
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_3: -1174318584
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_30: -472445181
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_31: 159238479
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_32: -1212931864

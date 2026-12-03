@@ -6,12 +6,14 @@ namespace DonKa
     public class BalloonActor : BalloonPart
     {
         [SerializeField] private string blowState;
+        [SerializeField] private string popState;
         [SerializeField] private string failState;
         [SerializeField] private bool hideWhenDone = true;
 
         private Animator _animator;
         private SpriteRenderer _spriteRenderer;
         private int _blowHash;
+        private int _popHash;
         private int _failHash;
         private int _currentHash;
         private float _lastProgress;
@@ -26,6 +28,7 @@ namespace DonKa
             _spriteRenderer = GetComponent<SpriteRenderer>();
 
             _blowHash = ToHash(blowState);
+            _popHash = ToHash(popState);
             _failHash = ToHash(failState);
 
             _spriteRenderer.enabled = false;
@@ -55,7 +58,8 @@ namespace DonKa
 
         public override void Succeed()
         {
-            Enter(_blowHash, blowState, false, _lastProgress);
+            if (_popHash != 0) Enter(_popHash, popState, false, 0f);
+            else Enter(_blowHash, blowState, false, _lastProgress);
         }
 
         public override void Fail()

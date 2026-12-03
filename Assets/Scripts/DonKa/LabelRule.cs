@@ -7,7 +7,6 @@ namespace DonKa
     {
         public float shortBelowBeats = 0.9f;
 
-        /// Trả về mảng song song với chart.notes: phần tử i là nhãn của note i.
         public LabelVariant[] Classify(ChartData chart)
         {
             var notes = chart.notes;
@@ -15,7 +14,6 @@ namespace DonKa
 
             for (int i = 0; i < notes.Count; i++)
             {
-                // Note cuối bài, hoặc không có note sau: nhãn đầy đủ
                 if (i + 1 >= notes.Count)
                 {
                     result[i] = LabelVariant.Full;

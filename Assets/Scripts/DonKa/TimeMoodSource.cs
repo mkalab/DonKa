@@ -3,8 +3,6 @@ using UnityEngine;
 
 namespace DonKa
 {
-    /// Nguồn mood đơn giản nhất: khai báo thủ công theo đoạn thời gian trong Inspector.
-    /// Dùng để thử animation ngay, trước khi biết luật thật (gauge, combo, ...) là gì.
     public class TimedMoodSource : NoteMoodSource
     {
         [Serializable]

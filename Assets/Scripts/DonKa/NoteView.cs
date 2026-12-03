@@ -6,19 +6,20 @@ namespace DonKa
     {
         public readonly double nowMs;
         public readonly float hitX, spawnX, approachMs, y, z;
+        public readonly Vector2 balloonStop;
         public readonly float animPhase;
-        public ScrollContext(double nowMs, float hitX, float spawnX, float approachMs, float y, float z, float animPhase)
+        public ScrollContext(double nowMs, float hitX, float spawnX, Vector2 balloonStop, float approachMs, float y, float z, float animPhase)
         {
             this.nowMs = nowMs;
             this.hitX = hitX;
             this.spawnX = spawnX;
+            this.balloonStop = balloonStop;
             this.approachMs = approachMs;
             this.y = y;
             this.z = z;
             this.animPhase = animPhase;
         }
 
-        /// noteTime == nowMs thì nằm đúng vạch; càng xa trong tương lai càng về bên phải.
         public float XAt(double noteTimeMs)
         {
             float progress = (float)((noteTimeMs - nowMs) / approachMs);
@@ -35,7 +36,6 @@ namespace DonKa
         public virtual bool IsLong => false;
         public virtual bool IsBalloon => false;
 
-        /// Gọi MỖI LẦN lấy note ra từ pool: object được tái sử dụng nên phải đặt lại mọi trạng thái.
         public void Bind(NoteData data, NoteStyle style)
         {
             Data = data;
@@ -53,8 +53,7 @@ namespace DonKa
 
         protected abstract void OnBind(NoteStyle style);
         protected virtual void OnHit() { }
-
-        /// Tự đặt vị trí theo thời gian hiện tại.
+        
         public abstract void Layout(in ScrollContext ctx);
 
         public abstract void SetSortingOrder(int order);
