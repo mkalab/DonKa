@@ -51,7 +51,9 @@ namespace DonKa
 
             root.SetActive(false);
             _isShowed = false;
-            _animator = root.GetComponent<Animator>();
+            _animator = root.GetComponentInParent<Animator>();
+            if (_animator == null)
+                Debug.LogError("[DrumrollCounter] Không tìm thấy Animator trên root hoặc các object cha.", this);
         }
 
         private void OnEnable()
@@ -71,6 +73,13 @@ namespace DonKa
             if (_textPopAnimation != null)
                 _textPopAnimation.Tick(Time.deltaTime);
 
+            if (_phase != Phase.Hidden && !root.activeSelf)
+            {
+                Debug.LogWarning($"[DrumrollCounter] root bị tắt từ nơi khác khi phase={_phase}.", this);
+                Deactivate();
+                return;
+            }
+
             switch (_phase)
             {
                 case Phase.Lingering:
@@ -89,7 +98,12 @@ namespace DonKa
 
                 case Phase.Hiding:
                     _timer += Time.deltaTime;
-                    if (_timer >= maxHideSeconds || IsFinished(_hideHash)) Deactivate();
+                    if (_timer >= maxHideSeconds || IsFinished(_hideHash))
+                    {
+                        Debug.Log($"[DrumrollCounter] Hide kết thúc sau {_timer:F2}s " +
+                                  $"({(_timer >= maxHideSeconds ? "hết maxHideSeconds" : "clip chạy xong")})", this);
+                        Deactivate();
+                    }
                     break;
             }
         }
@@ -158,12 +172,15 @@ namespace DonKa
 
         private bool Play(int hash, string stateName)
         {
-            if (hash == 0 || _animator == null) return false;
+            if (hash == 0 || _animator == null) 
+            {
+                Debug.Log("[DrumrollCounter] Không có state '" + stateName + "' hoặc Animator null.", this);
+                return false;
+            }
 
             if (!_animator.HasState(0, hash))
             {
-                if (!_warned) Debug.LogWarning($"[DrumrollCounter] Controller không có state '{stateName}'.", this);
-                _warned = true;
+                Debug.LogWarning($"[DrumrollCounter] Controller không có state '{stateName}'.", this);
                 return false;
             }
 

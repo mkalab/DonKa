@@ -9,6 +9,12 @@ namespace DonKa.Tools
     {
         public int mode;                 // 0 = standard, 1 = taiko, 2 = catch, 3 = mania
         public string audioFileName;
+
+        public string title;
+        public string titleUnicode;
+        public string artist;
+        public string source;
+        public string tags;
         public List<NoteData> notes = new List<NoteData>();
 
         public int slidersAsHits;        // slider ngắn -> chuỗi note Don/Ka
@@ -74,6 +80,7 @@ namespace DonKa.Tools
                 switch (section)
                 {
                     case "General": ParseGeneral(line, result); break;
+                    case "Metadata": ParseMetadata(line, result); break;
                     case "Difficulty": ParseDifficulty(line, info); break;
                     case "TimingPoints": ParseTimingPoint(line, info); break;
                     case "HitObjects": hitObjectLines.Add(line); break;
@@ -146,7 +153,6 @@ namespace DonKa.Tools
             }
         }
 
-        // "Key: Value"
         static void ParseGeneral(string line, ParsedOsuChart result)
         {
             int colon = line.IndexOf(':');
@@ -159,6 +165,24 @@ namespace DonKa.Tools
                 result.audioFileName = value;
             else if (key == "Mode")
                 int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out result.mode);
+        }
+
+        static void ParseMetadata(string line, ParsedOsuChart result)
+        {
+            int colon = line.IndexOf(':');
+            if (colon < 0) return;
+
+            string key = line.Substring(0, colon).Trim();
+            string value = line.Substring(colon + 1).Trim();
+
+            switch (key)
+            {
+                case "Title": result.title = value; break;
+                case "TitleUnicode": result.titleUnicode = value; break;
+                case "Artist": result.artist = value; break;
+                case "Source": result.source = value; break;
+                case "Tags": result.tags = value; break;
+            }
         }
 
         // "Key:Value"

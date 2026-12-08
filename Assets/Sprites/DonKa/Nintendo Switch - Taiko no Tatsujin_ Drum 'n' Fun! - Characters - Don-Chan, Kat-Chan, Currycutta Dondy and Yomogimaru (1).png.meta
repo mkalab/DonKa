@@ -69,7 +69,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: 4
     textureCompression: 1
@@ -270,8 +270,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_7
+      name: 1_ok_1
       rect:
         serializedVersion: 2
         x: 70
@@ -292,8 +291,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_8
+      name: 1_ok_2
       rect:
         serializedVersion: 2
         x: 440
@@ -314,8 +312,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan,
-        Kat-Chan, Currycutta Dondy and Yomogimaru (1)_9
+      name: 1_miss
       rect:
         serializedVersion: 2
         x: 801
@@ -2770,6 +2767,9 @@ TextureImporter:
       1_beforekiai_2: -1832434559
       1_beforekiai_3: -640668560
       1_beforekiai_4: -81795851
+      1_miss: -1952459499
+      1_ok_1: 2096707533
+      1_ok_2: 1416143016
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_100: -1674514256
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_101: -1786791586
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_102: -1215941576
@@ -2841,7 +2841,6 @@ TextureImporter:
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_67: -1139457413
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_68: -68508986
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_69: 523440655
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_7: 2096707533
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_70: 1435240989
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_71: -586443778
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_72: 1596140536
@@ -2852,7 +2851,6 @@ TextureImporter:
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_77: -1199159488
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_78: -1002514397
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_79: 653268347
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_8: 1416143016
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_80: 890372630
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_81: -1363512527
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_82: -1527427698
@@ -2863,7 +2861,6 @@ TextureImporter:
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_87: 1877925716
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_88: -1734321811
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_89: 1295088114
-      Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_9: -1952459499
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_90: -200399736
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_91: -1115018929
       Nintendo Switch - Taiko no Tatsujin_ Drum 'n' Fun! - Characters - Don-Chan, Kat-Chan, Currycutta Dondy and Yomogimaru (1)_92: 2082862703

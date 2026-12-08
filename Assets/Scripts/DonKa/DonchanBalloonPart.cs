@@ -2,18 +2,18 @@ using UnityEngine;
 
 namespace DonKa
 {
-    [RequireComponent(typeof(Donchan))]
+    [RequireComponent(typeof(DonBalloon))]
     public class DonchanBalloonPart : BalloonPart
     {
-        private Donchan _donchan;
+        private DonBalloon _donBalloon;
         private DonchanAnimation? _finishing;
         // [SerializeField] private string releaseMarker = "release";
 
-        public override bool IsDone => _finishing == null || _donchan.HasFinished(_finishing.Value);
+        public override bool IsDone => _finishing == null || _donBalloon.HasFinished(_finishing.Value);
 
         private void Awake()
         {
-            _donchan = GetComponent<Donchan>();
+            _donBalloon = GetComponent<DonBalloon>();
         }
 
         // private void OnEnable()  { _donchan.Marked = OnMarked; }
@@ -30,8 +30,8 @@ namespace DonKa
         public override void BeginBlow(float progress)
         {
             _finishing = null;
-            _donchan.Show();
-            _donchan.Play(DonchanAnimation.Idle);
+            _donBalloon.Show();
+            _donBalloon.Play(DonchanAnimation.Idle);
         }
 
         public override void Succeed()
@@ -42,7 +42,7 @@ namespace DonKa
         public override void Hide()
         {
             _finishing = null;
-            _donchan.Hide();
+            _donBalloon.Hide();
         }
 
         public override void Fail()
@@ -52,7 +52,7 @@ namespace DonKa
 
         private void Finish(DonchanAnimation animation)
         {
-            _finishing = _donchan.Play(animation) ? animation : (DonchanAnimation?)null;
+            _finishing = _donBalloon.Play(animation) ? animation : (DonchanAnimation?)null;
         }
     }
 }

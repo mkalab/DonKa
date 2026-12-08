@@ -13,6 +13,14 @@ MonoBehaviour:
   m_Name: ANRI - Kanashimi ga Tomaranai (Yukiyo) [Tragic Love Extra]
   m_EditorClassIdentifier: 
   music: {fileID: 8300000, guid: 6c4d192928449d840875ff7256b066e0, type: 3}
+  title: Kanashimi ga Tomaranai
+  titleUnicode: "\u60B2\u3057\u307F\u304C\u3068\u307E\u3089\u306A\u3044"
+  artist: ANRI
+  source: 
+  tags: "city pop funk jpop japanese Timely!! Kawashima Eiko \u5DDD\u5D8B\u6804\u5B50
+    \u30A2\u30F3\u30EA \u30BF\u30A4\u30E0\u30EA i can't cant stop the loneliness"
+  genre: 1
+  backgroundOverride: {fileID: 11400000, guid: 842c88132bfb7644d9da48682c2232bc, type: 2}
   notes:
   - timeMs: 268
     type: 1

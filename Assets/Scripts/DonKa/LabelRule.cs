@@ -7,7 +7,7 @@ namespace DonKa
     {
         public float shortBelowBeats = 0.9f;
 
-        public LabelVariant[] Classify(ChartData chart)
+        public LabelVariant[] Classify(ChartDataSO chart)
         {
             var notes = chart.notes;
             var result = new LabelVariant[notes.Count];

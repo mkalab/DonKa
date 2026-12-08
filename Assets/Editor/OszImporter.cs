@@ -12,8 +12,8 @@ namespace DonKa.Tools
     /// Menu: Assets > DonKa > Import .osz...  (cũng hiện khi chuột phải trong cửa sổ Project)
     /// .osz thực chất là file zip chứa: nhiều file .osu (mỗi độ khó một file) + file nhạc + ảnh nền.
     /// Tool này đọc thẳng từ .osz, không cần giải nén tay:
-    ///   - mỗi file .osu (mode 0/1) -> 1 ChartData asset
-    ///   - file nhạc -> giải nén vào Assets và gán vào ChartData.music
+    ///   - mỗi file .osu (mode 0/1) -> 1 ChartDataSO asset
+    ///   - file nhạc -> giải nén vào Assets và gán vào ChartDataSO.music
     public static class OszImporter
     {
         const string OutputRoot = "Assets/Charts";
@@ -37,7 +37,7 @@ namespace DonKa.Tools
             Directory.CreateDirectory(Path.GetFullPath(folderAsset));
 
             var clipCache = new Dictionary<string, AudioClip>(StringComparer.OrdinalIgnoreCase);
-            ChartData firstChart = null;
+            ChartDataSO firstChart = null;
             int created = 0;
 
             using (var fs = File.OpenRead(oszPath))
@@ -76,8 +76,13 @@ namespace DonKa.Tools
                         clipCache[parsed.audioFileName] = clip;
                     }
 
-                    var chart = ScriptableObject.CreateInstance<ChartData>();
+                    var chart = ScriptableObject.CreateInstance<ChartDataSO>();
                     chart.music = clip;
+                    chart.title = parsed.title;
+                    chart.titleUnicode = parsed.titleUnicode;
+                    chart.artist = parsed.artist;
+                    chart.source = parsed.source;
+                    chart.tags = parsed.tags;
                     int removed = FilterCloseNotes(parsed.notes, MinGapMs);
                     chart.notes = parsed.notes;
                     chart.timing = parsed.timing;

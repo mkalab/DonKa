@@ -6,12 +6,14 @@ namespace DonKa
     {
         [SerializeField] SongClock clock;
         [SerializeField] NoteManager notes;
-        [SerializeField] ChartData chart;  
+        [SerializeField] ChartDataSO chart;
+        [SerializeField] private BackgroundThemeHost background;
 
         void Start()
         {
             notes.Init(chart);
             clock.Play(chart.music);
+            if (background != null) background.Apply(chart);
         }
 
         void OnGUI()

@@ -21,7 +21,7 @@ namespace DonKa
         [SerializeField] private float approachTimeMs = 1500f;
         [SerializeField] private int longNoteOrder = 2;       // note dài nằm dưới mọi note thường
         [SerializeField] private int hitNoteOrderBase = 3;    // note thường: note sớm hơn nằm trên
-        private ChartData _chart;   
+        private ChartDataSO _chart;
         [Header("Label")]
         [SerializeField] private LabelRule labelRule;
         [SerializeField] private LabelVariant[] labels;
@@ -45,7 +45,7 @@ namespace DonKa
         [SerializeField] private Transform balloonAnchor; 
 
         public IReadOnlyList<NoteView> ActiveNotes => activeNotes;
-        public ChartData Chart => _chart;
+        public ChartDataSO Chart => _chart;
         public static NoteManager Instance;
 
         void Awake()
@@ -63,7 +63,6 @@ namespace DonKa
                 return;
             }
 
-            // Mỗi loại note có pool riêng vì prefab (và Animator) khác nhau
             foreach (NoteVisualSet.Entry entry in visuals.entries)
             {
                 if (entry.prefab == null) continue;
@@ -91,7 +90,7 @@ namespace DonKa
             CacheLayout();
         }
 
-        public void Init(ChartData data)
+        public void Init(ChartDataSO data)
         {
             _chart = data;
             _nextIndex = 0;

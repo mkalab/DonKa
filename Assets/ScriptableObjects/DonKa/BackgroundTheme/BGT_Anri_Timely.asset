@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8b35362e6fc09148b300628f224d236, type: 3}
+  m_Name: BGT_Anri_Timely
+  m_EditorClassIdentifier: 
+  season: 2
+  decorPrefab: {fileID: 5708045445243662201, guid: ff5d09bf8f09a994f871b1ab9d4748ba, type: 3}

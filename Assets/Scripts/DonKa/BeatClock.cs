@@ -11,7 +11,7 @@ namespace DonKa
         public static BeatClock Instance { get; private set; }
 
         public double Beat { get; private set; }
-        public float BeatLengthMs { get; private set; } = ChartData.DefaultBeatLengthMs;
+        public float BeatLengthMs { get; private set; } = ChartDataSO.DefaultBeatLengthMs;
         public float Bpm => 60000f / BeatLengthMs;
 
         public bool IsKiai { get; private set; }
@@ -38,7 +38,7 @@ namespace DonKa
 
         private void Update()
         {
-            ChartData chart = NoteManager.Instance != null ? NoteManager.Instance.Chart : null;
+            ChartDataSO chart = NoteManager.Instance != null ? NoteManager.Instance.Chart : null;
 
             if (chart == null || !clock.IsPlaying)
             {

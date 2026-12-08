@@ -43,7 +43,7 @@ namespace DonKa
 
             if (!autoPlay) return;
 
-            ChartData chart = notes.Chart;
+            ChartDataSO chart = notes.Chart;
             if (chart == null) return;
 
             double time = clock.SongTimeMs - hitOffsetMs;
@@ -105,7 +105,7 @@ namespace DonKa
         // Bật lại giữa chừng: bỏ qua những note đã trôi qua để không gõ dồn một loạt
         void SkipPast(double time)
         {
-            ChartData chart = notes.Chart;
+            ChartDataSO chart = notes.Chart;
             if (chart == null) return;
 
             var list = chart.notes;

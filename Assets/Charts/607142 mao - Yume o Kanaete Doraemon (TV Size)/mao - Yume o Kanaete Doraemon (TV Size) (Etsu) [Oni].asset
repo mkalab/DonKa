@@ -13,6 +13,15 @@ MonoBehaviour:
   m_Name: mao - Yume o Kanaete Doraemon (TV Size) (Etsu) [Oni]
   m_EditorClassIdentifier: 
   music: {fileID: 8300000, guid: a3a2dde090db36f46ad1594b7dc38f4e, type: 3}
+  title: Yume o Kanaete Doraemon (TV Size)
+  titleUnicode: "\u5922\u3092\u304B\u306A\u3048\u3066\u30C9\u30E9\u3048\u3082\u3093
+    (TV Size)"
+  artist: mao
+  source: "\u30C9\u30E9\u3048\u3082\u3093"
+  tags: "japanese pop j-pop jpop anime \u30A2\u30CB\u30E1 opening op doraemon \u3072\u307E\u308F\u308A\u30AD\u30C3\u30BA
+    fujiko f. fujio \u85E4\u5B50\u30FBf\u30FB\u4E0D\u4E8C\u96C4 swing"
+  genre: 2
+  backgroundOverride: {fileID: 0}
   notes:
   - timeMs: 634
     type: 0

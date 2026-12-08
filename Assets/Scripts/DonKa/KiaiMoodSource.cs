@@ -9,9 +9,9 @@ namespace DonKa
         [Tooltip("Mood của note nằm trong đoạn kiai. Đặt bằng Normal Mood nếu muốn kiai không đổi mặt note")]
         [SerializeField] private NoteMood kiaiMood = NoteMood.BigSmile;
 
-        private ChartData _chart;
+        private ChartDataSO _chart;
 
-        public override void Init(ChartData chart)
+        public override void Init(ChartDataSO chart)
         {
             _chart = chart;
         }

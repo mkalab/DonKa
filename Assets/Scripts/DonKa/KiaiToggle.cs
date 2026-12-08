@@ -2,15 +2,12 @@
 
 namespace DonKa
 {
-    /// Bật/tắt các object (lửa quanh vòng judgment, lớp nền, đèn...) theo kiai,
-    /// kèm hiệu ứng một lượt khi vào hoặc ra kiai.
-    /// Script đặt trên object LUÔN BẬT; các object được bật/tắt phải là object KHÁC.
     public class KiaiToggle : MonoBehaviour
     {
         [SerializeField] private GameObject[] activeDuringKiai;
         [SerializeField] private GameObject[] activeOutsideKiai;
-        [SerializeField] private OneShotEffect onKiaiStart;
-        [SerializeField] private OneShotEffect onKiaiEnd;
+        [SerializeField] private OneShotEffect[] onKiaiStart;
+        [SerializeField] private OneShotEffect[] onKiaiEnd;
 
         private void OnEnable()
         {
@@ -42,8 +39,12 @@ namespace DonKa
 
             if (!playEffect) return;
 
-            OneShotEffect effect = kiai ? onKiaiStart : onKiaiEnd;
-            if (effect != null) effect.Play();
+            OneShotEffect[] effects = kiai ? onKiaiStart : onKiaiEnd;
+            for(int i = 0; i < effects.Length; i++)
+            {
+                if (effects[i] == null) continue;
+                effects[i].Play();
+            }
         }
 
         private void SetAll(GameObject[] targets, bool active)

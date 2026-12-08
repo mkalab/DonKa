@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aff06b14f7a7c1d428d41039a68156c2, type: 3}
+  m_Name: BGC_Donchan
+  m_EditorClassIdentifier: 
+  id: 1
+  displayName: Donchan
+  preview: {fileID: -1599397141, guid: f3296c9db4d3c2648a764c32570dcb5d, type: 3}
+  prefab: {fileID: 3121217424557195697, guid: 0c19510bf25ff49429a76dfa137110b1, type: 3}
+  controller: {fileID: 9100000, guid: 0ea9adb66e71722429c537f055636470, type: 2}
+  loopBeats: 1
+  kiaiLoopBeats: 2
