@@ -9,17 +9,9 @@ using UnityEngine;
 
 namespace DonKa.Tools
 {
-    /// Menu: Assets > DonKa > Import .osz...  (cũng hiện khi chuột phải trong cửa sổ Project)
-    /// .osz thực chất là file zip chứa: nhiều file .osu (mỗi độ khó một file) + file nhạc + ảnh nền.
-    /// Tool này đọc thẳng từ .osz, không cần giải nén tay:
-    ///   - mỗi file .osu (mode 0/1) -> 1 ChartDataSO asset
-    ///   - file nhạc -> giải nén vào Assets và gán vào ChartDataSO.music
     public static class OszImporter
     {
         const string OutputRoot = "Assets/Charts";
-
-        // Bỏ note Don/Ka nằm cách note Don/Ka trước dưới số ms này (0 = không lọc).
-        // Nếu các cụm note dính nhau khó đọc, thử 80 đến 100.
         const int MinGapMs = 0;
 
         [MenuItem("Assets/DonKa/Import .osz...")]
@@ -132,7 +124,6 @@ namespace DonKa.Tools
             return AssetDatabase.LoadAssetAtPath<AudioClip>(assetPath);
         }
 
-        // Tên trong .osu đôi khi khác hoa/thường với tên trong zip, và có thể nằm trong thư mục con
         static ZipArchiveEntry FindEntry(ZipArchive zip, string name)
         {
             foreach (ZipArchiveEntry e in zip.Entries)
@@ -150,7 +141,6 @@ namespace DonKa.Tools
             while ((line = reader.ReadLine()) != null) yield return line;
         }
 
-        // Bỏ note Don/Ka quá sát note Don/Ka trước đó. Drumroll/Balloon giữ nguyên. Trả về số note đã bỏ.
         static int FilterCloseNotes(List<NoteData> notes, int minGapMs)
         {
             if (minGapMs <= 0) return 0;

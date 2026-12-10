@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b5e179416a3304e931039a3c3444b7, type: 3}
+  m_Name: SongCatalog
+  m_EditorClassIdentifier: 
+  songs:
+  - {fileID: 11400000, guid: d85f6adc9857ff5499b1675f8f947d41, type: 2}
+  - {fileID: 11400000, guid: 96848c78bd83327408cd37cd15837095, type: 2}
+  - {fileID: 11400000, guid: 4e9b287ae9cd0a64ba9685f3cd440aa4, type: 2}
+  - {fileID: 11400000, guid: 9b1e87916ed5be745927945392cb93fc, type: 2}
+  - {fileID: 11400000, guid: 985865e36d2b87b46ac35cee314910e6, type: 2}

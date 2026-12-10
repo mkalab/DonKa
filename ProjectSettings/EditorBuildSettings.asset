@@ -6,6 +6,18 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: 3941f8f55dbc67942a405c232a650bf8
+  - enabled: 1
+    path: Assets/Scenes/SelectSongScene.unity
+    guid: 168b3a56502f46446a70e7cf0cde91a4
+  - enabled: 1
+    path: Assets/Scenes/SelectSongDifficultyScene.unity
+    guid: 3575225068a061942b6e4aaeb8392597
+  - enabled: 1
+    path: Assets/Scenes/SelectBGCScene.unity
+    guid: 709fcd5b4471c5343b4b3f5644b6c263
+  - enabled: 1
+    path: Assets/Scenes/MainGamePlayScene.unity
+    guid: 9cba8e7996029384cbf709bde931a730
   m_configObjects: {}

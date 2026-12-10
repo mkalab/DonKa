@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39e2ae21a3d256d4f84adff3c8de4b91, type: 3}
+  m_Name: JumpUpSuperStart
+  m_EditorClassIdentifier: 
+  charts:
+  - {fileID: 11400000, guid: 1249c01a1974fcf40a09f1a182e94152, type: 2}
+  - {fileID: 11400000, guid: 897d2ade6e021144d9821f1da60c4028, type: 2}
+  - {fileID: 11400000, guid: 2ce35db5f63ceec429d5bf22ec8d07d8, type: 2}
+  - {fileID: 11400000, guid: 97c0aec1020d32d4faca8eb53de881ff, type: 2}
+  - {fileID: 11400000, guid: ffa387f4c0f2ce443b7625ca62eff167, type: 2}
+  - {fileID: 11400000, guid: de96c7fa65d8ee8419092e54216174c7, type: 2}
